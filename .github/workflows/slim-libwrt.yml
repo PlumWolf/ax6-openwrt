@@ -8,6 +8,9 @@ name: ax6-精简版【仅 LibWrt】
 on:
   #对应的是 UTC 时间，需要转换，0 代表北京时间8点，每个月2日/15日12点编译一次
   #关闭则手动编译
+  push:
+    paths:
+      - 'Config/slim.config'
   workflow_dispatch:
 
 env:
